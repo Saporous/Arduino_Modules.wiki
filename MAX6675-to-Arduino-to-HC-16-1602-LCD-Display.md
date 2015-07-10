@@ -1,4 +1,4 @@
-## HC-16 LiquidCrystal_I2C For Arduino 1602LCD Display
+## MAX6675 to Arduino to HC-16 1602 LCD Display
 A basic implementation of the SainSmart HC-16 breakout board. It uses I2C
 to communicate with an Arduino board to display messages on a LCD display.
 It currently works with a 20x4 character display, but may be modified to
